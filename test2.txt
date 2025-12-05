@@ -1,3 +1,12 @@
 alsjdff
 ;lskajdff
 ;lkjdfa
+
+git remote add origin https://github.com/IbrahimQandeelPro/test-repo.git
+git branch -M main
+
+git push origin main
+
+git push -u origin main 
+
+git push 
